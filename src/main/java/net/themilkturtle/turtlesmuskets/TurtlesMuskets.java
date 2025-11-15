@@ -17,10 +17,10 @@ import org.slf4j.Logger;
 @Mod(TurtlesMuskets.MOD_ID)
 public class TurtlesMuskets
 {
-    // Define mod id in a common place for everything to reference
+
     public static final String MOD_ID = "turtlesmuskets";
     // Directly reference a slf4j logger
-    private static final Logger LOGGER = LogUtils.getLogger();
+    public static final Logger LOGGER = LogUtils.getLogger();
 
     public TurtlesMuskets(FMLJavaModLoadingContext context)
     {
